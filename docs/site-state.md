@@ -4,7 +4,7 @@
 
 ## Estado actual
 
-**Última actualización:** 1 de junio de 2026
+**Última actualización:** 29 de diciembre de 2026
 **Versión del sitio:** 1.2.0
 **URL de producción:** https://resorts-allinclusive.com
 **Repo:** https://github.com/jorgeruiz/Resorts-All-Inclusive
@@ -52,17 +52,23 @@ Estos items no dependen de desarrollo — requieren activos o configuraciones de
 - [ ] Agregar logo PNG/SVG del cliente (actualmente logotipo es texto "ResortsAI")
 - [ ] Crear páginas `/aviso-de-privacidad` y `/terminos-y-condiciones`
 - [ ] Completar campos `sameAs` del schema JSON-LD con redes sociales del cliente
-- [ ] Confirmar GA4 Measurement ID (actualmente GTM-KPXN2KB2 + Google Ads AW-18234493762 activos; GA4 pendiente)
+- [ ] Confirmar GA4 Measurement ID (actualmente GTM-PLLX5CQV + Google Ads AW-18234493762 activos; GA4 pendiente)
 - [ ] Verificar propiedad en Google Search Console
 
 ---
 
 ## Historial de cambios
 
+### 29 de diciembre de 2026
+**GTM activo: GTM-PLLX5CQV**
+
+- [x] **GTM activo** — GTM-PLLX5CQV en `<head>` (script inline async con `gtm.start` / `gtm.js`) y `<body>` (noscript iframe `https://www.googletagmanager.com/ns.html?id=GTM-PLLX5CQV`)
+- [x] **Google Ads sin cambios** — AW-18234493762, conversión de llamadas y `CallModal` se mantienen
+
 ### v1.2.0 — 31 de mayo de 2026
 **Tracking, modales de llamada, carrusel de hoteles, hero video**
 
-- [x] **GTM integrado** — GTM-KPXN2KB2 en `<head>` (script inline) y `<body>` (noscript iframe)
+- [x] **GTM integrado** — contenedor GTM en `<head>` (script inline) y `<body>` (noscript iframe)
 - [x] **Google Ads integrado** — AW-18234493762 con tracking de conversión de llamada
 - [x] **CallModal** — modal contextual de llamada que se abre desde cualquier sección con mensaje personalizado por destino/hotel. Usa custom events (`window.dispatchEvent`) — sin Context ni prop drilling
 - [x] **FloatingCallButtons** — burbuja fija desktop (bottom-right) + barra fija mobile (bottom full-width), siempre visibles en pantalla
